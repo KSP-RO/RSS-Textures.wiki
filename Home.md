@@ -1,0 +1,13 @@
+Welcome to the RSS-Textures wiki!
+
+Dependencies
+
+*Module Manager [Github Link](https://github.com/sarbian/ModuleManager)
+
+*Kopernicus Planetary System Modifier  [Github Link](https://github.com/Kopernicus/Kopernicus)
+
+*Modular Flight Integrator  [Github Link](https://github.com/sarbian/ModularFlightIntegrator)
+
+*Real Solar System [Github Link](https://github.com/KSP-RO/RealSolarSystem)
+
+
