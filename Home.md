@@ -10,4 +10,7 @@ Dependencies
 
 *Real Solar System [Github Link](https://github.com/KSP-RO/RealSolarSystem)
 
+Alternate Textures
+[Pap's ScaledRSS-Textures](https://github.com/pap1723/ScaledRSS-Textures)
+
 
