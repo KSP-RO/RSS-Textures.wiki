@@ -1,6 +1,7 @@
 Welcome to the RSS-Textures wiki!
 
 Dependencies
+*Real Solar System [Github Link](https://github.com/KSP-RO/RealSolarSystem)
 
 *Module Manager [Github Link](https://github.com/sarbian/ModuleManager)
 
